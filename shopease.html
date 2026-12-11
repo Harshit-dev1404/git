@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #f5f5f5;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+
+
+        .header {
+            background-color: black;
+            width: 100%;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;}
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color:white;
+            display: flex;
+            justify-content: space-around;
+
+            position: relative;
+            left: 20px;
+
+        }
+
+        .nav {
+            justify-content: center;
+            gap: 20px;
+            color: white;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color:white;
+            font-size: 16px;
+        }
+        .nav a:hover {
+            color: #269bd3;
+        }
+
+        .icons {
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+        }
+        .login-btn{
+            border: #269bd3;
+            border-radius: 15px;
+            position: relative;
+            right: 20px;
+            background-color:#269bd3;
+        }
+        button:hover {            
+            background-color: #182385;
+            cursor: pointer;
+            transform: scale(1.05);
+            transition: 0.3s;}
+        .box:hover{
+            background-color: #ffffff;
+            cursor: pointer;
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+
+        .container {
+            width: 90%;
+            align-self: center;
+
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+
+
+
+
+
+
+
+        .content {
+            background-color: #dceef7;
+            border-radius: 10px;
+            min-height: 150px;
+
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .text {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .text h1 {
+            color: #263b42;
+        }
+
+        .text p {
+            color: #657780;
+        }
+
+        button {
+            background-color: #269bd3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 12px 22px;
+        }
+
+        .image {
+            font-size: 60px;
+        }
+
+
+
+
+
+
+        .section {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        h2 {
+            color: #333;
+            font-size: 20px;
+        }
+
+        .box {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        .item {
+            background-color: white;
+            flex: 1;
+            height: 80px;
+            border-radius: 8px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+
+            color: #555;
+        }
+
+        .item:hover {
+            background-color: #00a8f6;
+        }
+
+        .item span {
+            font-size: 22px;
+        }
+
+
+
+
+        .products {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card {
+            background-color: white;
+            flex: 1;
+            border-radius: 8px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .photo {
+            background-color: #edf1f2;
+            width: 100%;
+            height: 150px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 55px;
+        }
+
+        .card p {
+            color: #269bd3;
+            font-weight: bold;
+        }
+        @media print{
+            .header{
+            display:none;}
+            div{background-color: blue;}        
+        }
+        @media(max-width: 768px){
+            .container{flex-wrap: wrap;}
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header class="header">
+
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <nav class="nav">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="login-btn"><button>Login</button></div>
+
+    </header>
+
+
+    <main class="container">
+
+
+        <div class="content">
+
+            <div class="text">
+
+                <h1>Big Shopping Sale!</h1>
+
+                <p>
+                    Discover amazing products at affordable prices.
+                </p>
+
+                <button>Shop Now</button>
+
+            </div>
+
+            <div class="image">
+                🛍️
+            </div>
+
+        </div>
+
+
+        <div class="section">
+
+            <h2>Shop By Category</h2>
+
+            <div class="box">
+
+                <div class="item">
+                    <span>📱</span>
+                    Mobiles
+                </div>
+
+                <div class="item">
+                    <span>💻</span>
+                    Laptops
+                </div>
+
+                <div class="item">
+                    <span>👕</span>
+                    Fashion
+                </div>
+
+                <div class="item">
+                    <span>⌚</span>
+                    Accessories
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="section">
+
+            <h2>Featured Products</h2>
+
+            <div class="products">
+
+                <div class="card">
+                    <div class="photo">💻</div>
+                    <h3>Laptop</h3>
+                    <p>₹45,999</p>
+                </div>
+
+                <div class="card">
+                    <div class="photo">📱</div>
+                    <h3>Smartphone</h3>
+                    <p>₹19,999</p>
+                </div>
+
+                <div class="card">
+                    <div class="photo">🎧</div>
+                    <h3>Headphones</h3>
+                    <p>₹1,999</p>
+                </div>
+
+                <div class="card">
+                    <div class="photo">⌚</div>
+                    <h3>Smart Watch</h3>
+                    <p>₹2,999</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
